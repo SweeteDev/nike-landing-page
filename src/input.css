@@ -1,0 +1,154 @@
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-custom: 37.5rem;
+  --breakpoint-customx: 39.375rem;
+  --breakpoint-customxx: 53.125rem;
+  --breakpoint-4xxl: 59.9375rem;
+  --breakpoint-mdxx: 75rem;
+
+  --color-pudiom-white: #f5f5f5;
+  --color-pudiom-black: #111111;
+  --color-pudiom-gray: #cacacb;
+  --color-pudiom-gray-200: #e5e5e5;
+  --color-pudiom-gray-300: #cacacb;
+  --color-pudiom-gray-400: #707072;
+
+  --font-Arial: "Arial";
+}
+
+@utility container {
+  margin-left: auto;
+  margin-right: auto;
+}
+body {
+  overflow-x: hidden;
+}
+.input-rounded {
+  border-top-right-radius: 24px;
+  border-bottom-right-radius: 24px;
+}
+
+.submenu-styles {
+  color: #6a7282;
+  transition: all;
+}
+.submenu-styles:hover {
+  color: #111111;
+}
+.submenu-rounded {
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 15px;
+}
+
+.nav-links-border-bottom:hover {
+  border-bottom: 2px solid black;
+}
+.super-submenu-style {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  color: #6a7282;
+  line-height: 20px;
+}
+.super-submenu-style:hover {
+  @apply text-pudiom-black transition-colors;
+}
+
+.submenu {
+  @apply absolute left-0 top-[45px] bottom-0 right-0 w-screen opacity-0 invisible scale-y-95 origin-top transform group-hover:opacity-100 group-hover:visible group-hover:scale-y-100 transition-all duration-200 z-40 bg-white;
+}
+.submenu-wrapper {
+  @apply py-[52px] gap-[75px] px-12 flex justify-center xl:justify-start items-start max-w-[1200px] mx-auto;
+}
+.search-box-style {
+  @apply p-1.5 px-4 bg-pudiom-white rounded-full hover:bg-pudiom-gray-200;
+}
+.overlay-animation {
+  transform: translate(50px, 50px) scale(0.95);
+  transform-origin: bottom right;
+  transition: opacity 200ms ease, transform 200ms ease;
+}
+.logo-animation {
+  opacity: 0;
+  transform: translate(30px) scale(0.8);
+  transform-origin: right;
+  transition: opacity 200ms ease, transform 200ms ease;
+  transition-delay: 200ms;
+}
+.search-box-animation {
+  opacity: 0;
+  transform: translate(30px) scale(0.8);
+  transform-origin: right;
+  transition: opacity 400ms ease, transform 400ms ease;
+  transition-delay: 200ms;
+}
+.cancel-btn-animation {
+  opacity: 0;
+  transform: translate(5px) scale(0.7);
+  transform-origin: right;
+  transition: opacity 200ms ease, transform 200ms ease;
+  transition-delay: 200ms;
+}
+.content-search-box-animation {
+  opacity: 0;
+  transform: translate(80px, 80px) scale(0.95);
+  transform-origin: bottom right;
+  transition: opacity 500ms ease, transform 500ms ease;
+  transition-delay: 500ms;
+}
+.show-search-overlay {
+  opacity: 100;
+  visibility: visible;
+  transform: translateY(0);
+}
+.search-overlay.show-search-overlay .logo-animation {
+  opacity: 1;
+  transform: translate(0, 0) scale(1);
+}
+.search-overlay.show-search-overlay .search-box-animation {
+  opacity: 1;
+  transform: translate(0, 0) scale(1);
+}
+.search-overlay.show-search-overlay .cancel-btn-animation {
+  opacity: 1;
+  transform: translate(0, 0) scale(1);
+}
+.search-overlay.show-search-overlay .content-search-box-animation {
+  opacity: 1;
+  transform: translate(0, 0) scale(1);
+}
+
+.slides {
+  transform: translateX(0%);
+  transition: transform 0.7s ease-in-out;
+}
+.backdrop.active-backdrop {
+  @apply opacity-100;
+}
+.sidebar.active-sidebar {
+  @apply translate-x-0;
+}
+.wrapper.active-wrapper {
+  @apply pointer-events-auto opacity-100;
+}
+
+.shop-mobile-wrapper.active-shop-mobile-wrapper {
+  @apply translate-y-0;
+}
+.top-wrapper {
+  transition: margin-bottom 0.9s ease;
+}
+.top-wrapper {
+  @apply duration-700;
+}
+
+.menu-acardion-wrapper-mobile .title.showAnswer .question-icon {
+  @apply rotate-180 transition duration-300 ease-in-out;
+}
+.last-link-menu-wrapper:hover .summary-caret {
+  @apply rotate-180;
+}
+/* toye the varable toye site tailwind mituni varable haye jadid ro baraye meghdar dehye jadid peyda koni */
+/* bejajye child: style, faghat minevisim *:styles... niaz nis hata inja ezafash konim
+* => child haye mostaghim. **: => childe child haro ham dar bar migire */
